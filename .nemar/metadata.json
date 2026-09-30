@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG: Probabilistic Learning with Affective Feedback: Exp #1",
-  "description": "This EEG dataset comprises recordings from 25 college-age participants performing a reinforcement learning task with affective feedback, collected in 2018 at the Clinical Research Center Laboratory (CRCL) at the University of New Mexico. The study investigates the reward positivity component of the event-related potential and its sensitivity to affective liking during probabilistic learning. The dataset includes raw EEG data, behavioral task parameters, and analysis scripts supporting the published findings in Cognitive, Affective, & Behavioral Neuroscience.",
+  "description": "EEG recordings from 25 college-aged participants performing a probabilistic reinforcement learning task with affective feedback. Data were collected around 2018 in the CRCL at the University of New Mexico to examine how the Reward Positivity is influenced by affective liking of feedback. Additional scripts are included to clarify stimulus triggers and support secondary analyses.",
+  "methods_description": "Participants completed a reinforcement learning task with affective feedback while EEG was recorded. Stimulus trigger scripts from a secondary analysis are included; they differ from the scripts used in the associated paper.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -18,19 +19,18 @@
       "term": "reinforcement learning"
     },
     {
-      "term": "reward positivity"
-    },
-    {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
+      "term": "Reward Positivity"
     },
     {
       "term": "affective feedback"
     },
     {
       "term": "probabilistic learning"
+    },
+    {
+      "term": "Reward",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012201"
     }
   ],
   "related_identifiers": [
@@ -40,19 +40,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on003822",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1007/s13415-021-00925-6",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.18112/openneuro.ds003822.v1.1.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on003822",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_specific": "EEG Dataset",
@@ -60,7 +55,7 @@
     "eeg"
   ],
   "sizes": [
-    "6.2 GB (209 files)"
+    "5.82 GB (209 files)"
   ],
   "formats": [
     ".JPG",
@@ -77,6 +72,5 @@
     ".xlsx",
     ".yml"
   ],
-  "methods_description": "EEG data were collected from 25 college-age participants performing a reinforcement learning task with affective feedback. Data collection occurred circa 2018 at the Clinical Research Center Laboratory (CRCL) at the University of New Mexico.",
   "source_hash": "6d0b4ad94906c5cc8b4eb6b6714d1ea5bf6f8926cefa474f5ae1dea29284dc3c"
 }
